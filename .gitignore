@@ -1,0 +1,14 @@
+# Wyniki kompilacji i podglądy
+target/
+*.pdf
+!Documentation/Main.pdf
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# System
+Thumbs.db
+.DS_Store
+desktop.ini
