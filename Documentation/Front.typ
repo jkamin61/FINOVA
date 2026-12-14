@@ -17,8 +17,8 @@
     #text(size: 14pt)[
       *Autorzy:*
       \ Oskar Bujak s30586
-      \ Adam Kalinowski sxxxxx
-      \ Juliusz Kamiński sxxxxx
+      \ Adam Kalinowski s31250
+      \ Juliusz Kamiński s29352
     ]
   ]
 

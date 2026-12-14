@@ -90,6 +90,7 @@ Rezultatem pracy będzie działająca aplikacja internetowa z relacyjną bazą d
 System zostanie wdrożony w środowisku testowym, a jego działanie będzie można zaprezentować na przygotowanych danych demonstracyjnych.
 
 == Technologie
+_Ostateczny wybór technologii wraz z uzasadnieniem zostanie przedstawiony w części projektowej._
 
 - *Frontend:* React, TypeScript
 - *Backend:* Java, Spring Boot, Spring Batch
